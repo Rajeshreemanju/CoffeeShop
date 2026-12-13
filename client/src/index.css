@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+@keyframes scrollTestimonials {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-scroll {
+  display: flex;
+  width: max-content;
+  animation: scrollTestimonials 30s linear infinite;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
+}
